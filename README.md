@@ -1,6 +1,6 @@
 ---
 title: APERTURE AUDIT
-emoji: ◎
+emoji: 🔍
 colorFrom: purple
 colorTo: gray
 sdk: streamlit
